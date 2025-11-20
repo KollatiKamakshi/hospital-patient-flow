@@ -1,0 +1,19 @@
+{
+    "cSpell.words": [
+        "agentic",
+        "aiohttp",
+        "Explainability",
+        "fastapi",
+        "fhir",
+        "ipynb",
+        "kaggle",
+        "Kamakshi",
+        "Kollati",
+        "pytest",
+        "SNOMED",
+        "Streamlit",
+        "uvicorn"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
+}
